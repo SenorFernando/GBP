@@ -1,12 +1,6 @@
 {
-  "updated": "2026-12-10T16:05:00-07:00",
+  "updated": "2026-12-10T17:31:00-07:00",
   "items": [
-    {
-      "id": 1,
-      "texto": "Comprar vitaminas en Target o sprouts",
-      "status": "pending",
-      "closed_at": null
-    },
     {
       "id": 2,
       "texto": "Regresar cosas de Amazon",
@@ -14,8 +8,8 @@
       "closed_at": null
     },
     {
-      "id": 3,
-      "texto": "Imprimir accesorio de tapa",
+      "id": 4,
+      "texto": "Comprar omega 3",
       "status": "pending",
       "closed_at": null
     }
