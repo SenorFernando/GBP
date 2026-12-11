@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:31:00-07:00",
+  "updated": "2026-12-10T17:32:00-07:00",
   "items": [
     {
       "id": 2,
@@ -10,6 +10,12 @@
     {
       "id": 4,
       "texto": "Comprar omega 3",
+      "status": "pending",
+      "closed_at": null
+    },
+    {
+      "id": 5,
+      "texto": "Reclamar retraso con American Airlines",
       "status": "pending",
       "closed_at": null
     }
