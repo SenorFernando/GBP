@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-10T17:32:00-07:00",
+  "updated": "2026-12-13T17:42:00-07:00",
   "items": [
     {
       "id": 2,
       "texto": "Regresar cosas de Amazon",
-      "status": "pending",
-      "closed_at": null
+      "status": "closed",
+      "closed_at": "2026-12-13T17:42:00-07:00"
     },
     {
       "id": 4,
       "texto": "Comprar omega 3",
-      "status": "pending",
-      "closed_at": null
+      "status": "closed",
+      "closed_at": "2026-12-13T17:42:00-07:00"
     },
     {
       "id": 5,
