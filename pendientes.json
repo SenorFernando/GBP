@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T17:42:00-07:00",
+  "updated": "2026-12-18T08:28:00-07:00",
   "items": [
     {
       "id": 2,
@@ -16,6 +16,18 @@
     {
       "id": 5,
       "texto": "Reclamar retraso con American Airlines",
+      "status": "pending",
+      "closed_at": null
+    },
+    {
+      "id": 6,
+      "texto": "Mandar medicina",
+      "status": "pending",
+      "closed_at": null
+    },
+    {
+      "id": 7,
+      "texto": "Regresar Amazon",
       "status": "pending",
       "closed_at": null
     }
