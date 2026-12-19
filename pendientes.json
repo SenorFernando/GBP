@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:28:00-07:00",
+  "updated": "2026-12-18T21:24:00-07:00",
   "items": [
     {
       "id": 2,
@@ -22,8 +22,8 @@
     {
       "id": 6,
       "texto": "Mandar medicina",
-      "status": "pending",
-      "closed_at": null
+      "status": "closed",
+      "closed_at": "2026-12-18T21:24:00-07:00"
     },
     {
       "id": 7,
